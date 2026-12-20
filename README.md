@@ -19,7 +19,7 @@ To create a 3D model from given orthographic projection.
 4. Understand the position and relationship between the three views.
 5. Select a suitable drawing scale, preferably 1:1, if the drawing sheet permits.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+![Procedure 1](images/proc_1.png)
 
 ### Step 2: Draw the Front View
 1. Draw a horizontal reference line for the Front View.
@@ -33,7 +33,7 @@ To create a 3D model from given orthographic projection.
 9. Add a centre line through the circular hole.
 10. Draw hidden lines to represent the internal edges.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+![Procedure 2](images/proc_2.png)
 
 ### Step 3: Draw the Top View
 1. Draw the Top View above the Front View.
@@ -47,7 +47,7 @@ To create a 3D model from given orthographic projection.
 9. Represent the hidden edges using dashed lines.
 10. Draw the necessary centre lines to indicate the positions of the holes.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+![Procedure 3](images/proc_3.png)
 
 ### Step 4: Draw the Right Side View
 1. Draw the Right Side View on the right side of the Front View.
@@ -59,7 +59,7 @@ To create a 3D model from given orthographic projection.
 7. Represent the internal edges using hidden (dashed) lines.
 8. Complete the Right Side View according to the given dimensions.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+![Procedure 4](images/proc_4.png)
 
 ### Step 5: Finishing the Drawing
 1. Check the alignment of all three orthographic views.
@@ -69,10 +69,6 @@ To create a 3D model from given orthographic projection.
 5. Add all necessary dimensions, arrows and extension lines.
 6. Erase unwanted construction lines.
 7. Check the accuracy and neatness of the completed drawing.
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
